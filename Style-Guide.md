@@ -7,10 +7,11 @@ Here's resources on how to style your code for it to remain consistent with the 
 * **Brackets, braces, parens:**
   * **Multiline:** Keep opening characters on the same line, with a line break afterwards. Keep closing characters on their own line, excepting related objects (such as an else or another closing character).
   > **Example:**
-  ```if (params) {
+```js
+if (params) {
   // code
 } else {
-  //code
+  // more code
 }
 // Unrelated code
 ```
