@@ -5,4 +5,12 @@ Here's resources on how to style your code for it to remain consistent with the 
 * **Try to keep each line at or under 80 characters.** This includes the two spaces for every level of indentation. I don't mind the occasional overage ('tis more trouble than it's worth at times), but if you have a line that extends to column 200, then you can almost certainly break that down some.
 * **Strings:** Use single quotes `'like such'`.
 * **Brackets, braces, parens:**
-* * **Multiline:** Keep opening characters on the same line, with a line break afterwards. Keep closing characters on their own line, excepting related objects (such as an else or another closing character).
+  * **Multiline:** Keep opening characters on the same line, with a line break afterwards. Keep closing characters on their own line, excepting related objects (such as an else or another closing character).
+  > **Example:** ```
+if (params) {
+  // code
+} else {
+  //code
+}
+// Unrelated code
+```
